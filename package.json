@@ -1,0 +1,43 @@
+{
+	"name": "deploy-validator",
+	"version": "1.0.0",
+	"description": "A TypeScript tool that validates deployment configurations before pushing to production",
+	"main": "dist/index.js",
+	"bin": {
+		"deploy-validator": "./dist/cli.js"
+	},
+	"scripts": {
+		"build": "tsc",
+		"start": "node dist/cli.js",
+		"dev": "ts-node src/cli.ts",
+		"lint": "eslint src/**/*.ts",
+		"test": "jest"
+	},
+	"keywords": [
+		"deployment",
+		"validation",
+		"configuration",
+		"devops"
+	],
+	"author": "",
+	"license": "MIT",
+	"dependencies": {
+		"ajv": "^8.12.0",
+		"chalk": "^4.1.2",
+		"commander": "^11.1.0",
+		"dotenv": "^16.3.1",
+		"js-yaml": "^4.1.0",
+		"semver": "^7.5.4",
+		"toml": "^3.0.0"
+	},
+	"devDependencies": {
+		"@types/js-yaml": "^4.0.9",
+		"@types/node": "^20.10.0",
+		"@types/semver": "^7.5.6",
+		"@typescript-eslint/eslint-plugin": "^6.13.0",
+		"@typescript-eslint/parser": "^6.13.0",
+		"eslint": "^8.55.0",
+		"ts-node": "^10.9.1",
+		"typescript": "^5.3.2"
+	}
+}
